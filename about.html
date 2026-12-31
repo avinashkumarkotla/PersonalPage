@@ -11,7 +11,7 @@
     content="About Avinash Kumar K. M. — Education, Research Experience, and Technical Skills." />
   <meta name="robots" content="index, follow" />
   <meta property="og:title" content="Avinash Kumar K. M. — Research Portfolio" />
-  <meta property="og:description" content="PhD thesis submitted · Mechanical Engineering · IIT Dharwad | 3D Modeling | Biomechanics | CAD | Research" />
+  <meta property="og:description" content="PhD · Mechanical Engineering · IIT Dharwad | 3D Modeling | Biomechanics | CAD | Research" />
   <meta property="og:image" content="images/profilePhoto.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://avinashkumarkotla.github.io/PersonalPage" />
@@ -51,7 +51,7 @@
       <div>
         <p class="label-mono">About Me</p>
         <h1 class="page-title">Avinash Kumar K. M.</h1>
-        <p class="page-subtitle">PhD thesis submitted · Mechanical Engineering · IIT Dharwad</p>
+        <p class="page-subtitle">PhD · Mechanical Engineering · IIT Dharwad</p>
       </div>
       <a class="btn btn-primary" href="pdfs/Avinash_KM_CV.pdf" target="_blank" style="align-self:flex-end;">📄 Download
         CV</a>
@@ -64,7 +64,7 @@
         <div class="edu-card">
           <h3>PhD in Mechanical Engineering</h3>
           <p class="institution">IIT Dharwad, India</p>
-          <p class="meta">2020 – 2026 (Thesis submitted) &nbsp;·&nbsp; CGPA: 8.47</p>
+          <p class="meta">2020 – 2026 &nbsp;·&nbsp; CGPA: 8.47</p>
         </div>
         <div class="edu-card">
           <h3>M.Tech in Machine Design</h3>
@@ -86,14 +86,9 @@
       <div class="research-block">
         <div>
           <h3>IIT Dharwad</h3>
-          <h4>Doctoral Student · Sep 2020 – 2026 (Thesis submitted)</h4>
-          <p><strong>Provisional Thesis:</strong> Case-specific 3D models of arbitrarily complex branched topologies for
-            modelling morphology and growth</p>
-          <p>My research work involves generating geometric models from three-dimensional images obtained from medical
-            scans and assessing the reconstruction accuracy using voxel and surface based accuracy metrics. Statistical
-            nature of surface deviation errors arising due to voxelization of continuous geometries was also explored.
-            Quantifying the smoothing behaviour using Laplace-Beltrami spectral analysis and morphological analysis of
-            tubular geometries form the other research domains my work spans across.</p>
+          <h4>Doctoral Student · Sep 2020 – 2026 </h4>
+          <p><strong>Provisional Thesis:</strong> Geometric Accuracy and Error Characterisation in 3D Reconstruction from Medical Images</p>
+          <p>  My doctoral research investigated geometric accuracy in medical-image-based 3D reconstruction. It examined segmentation and voxel-grid alignment, surface deviation arising from voxelisation and surface extraction, and the behaviour of mesh curvature and geometric distortion during smoothing. The work also explored the influence of reference-mesh resolution and accuracy evaluation methods on the errors reported.</p>
           <p><strong>Supervisor:</strong> Dr. Samarth S. Raut, Assistant Professor, IIT Dharwad</p>
         </div>
         <a data-lightbox="gallery" href="images/phd.png">
@@ -187,7 +182,7 @@
     <div class="footer-inner">
       <div>
         <p class="footer-name">Avinash Kumar K. M.</p>
-        <p style="font-size:0.85rem;">PhD thesis submitted · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
+        <p style="font-size:0.85rem;">PhD · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
       </div>
       <div class="footer-links">
         <a href="mailto:avinash.kumar.20@iitdh.ac.in">Email</a>
@@ -196,7 +191,13 @@
         <a href="pdfs/Avinash_KM_CV.pdf" target="_blank">CV</a>
       </div>
     </div>
-    <p class="footer-copy">© 2025 Avinash Kumar K. M. All rights reserved.</p>
+    <p class="footer-copy">
+      © <span id="current-year"></span> Avinash Kumar K. M. All rights reserved.
+    </p>
+
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
   </footer>
 
   <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});">↑</button>

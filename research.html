@@ -11,7 +11,7 @@
     content="Research work of Avinash Kumar K. M. — 3D reconstruction, mesh smoothing, morphological analysis, 3D printing." />
   <meta name="robots" content="index, follow" />
   <meta property="og:title" content="Avinash Kumar K. M. — Research Portfolio" />
-  <meta property="og:description" content="PhD thesis submitted · Mechanical Engineering · IIT Dharwad | 3D Modeling | Biomechanics | CAD | Research" />
+  <meta property="og:description" content="PhD · Mechanical Engineering · IIT Dharwad | 3D Modeling | Biomechanics | CAD | Research" />
   <meta property="og:image" content="images/profilePhoto.png" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://avinashkumarkotla.github.io/PersonalPage" />
@@ -46,12 +46,20 @@
   <main class="container">
 
     <div data-aos="fade-up" style="margin-bottom:40px;">
-      <p class="label-mono">PhD Research · Thesis submitted · IIT Dharwad</p>
+      <p class="label-mono">PhD · IIT Dharwad</p>
       <h1 class="page-title">Research</h1>
       <p class="page-subtitle">From medical scans to 3D geometry — the full pipeline.</p>
       <a href="viewer.html" class="btn btn-primary">🔬 Interactive 3D Viewer →</a>
       <a href="pipeline.html" class="btn btn-outline" style="margin-left:12px;">⚙️ Pipeline Walkthrough →</a>
     </div>
+
+    <!-- 0. PhD research summary -->
+    <section class="section-research" data-aos="fade-up">
+      <h2>PhD Research — Medical-Image-Based 3D Reconstruction</h2>
+      <p>
+        My doctoral research focused on geometric accuracy in 3D reconstruction from medical images. It investigated segmentation and voxel-grid alignment, surface deviation during reconstruction, and curvature and geometric distortion during mesh smoothing. The work also examined how reference resolution and evaluation methods influence the accuracy measures obtained.
+      </p>
+    </section>
 
     <!-- 1. Medical Scans -->
     <section class="section-research" data-aos="fade-up">
@@ -112,9 +120,7 @@
           <p>Mesh smoothing is a critical post-processing step applied to all tessellations. It removes staircase
             artefacts and jaggedness introduced by imaging and hardware limitations, producing smooth continuous
             geometries.</p>
-          <p>The trade-off: smoothing can inadvertently erode intricate features. A spectral stopping criterion using
-            the Laplace-Beltrami eigenvalue spectrum was developed to address this. The video demonstrates the effect of
-            Laplacian smoothing with a sufficient scaling factor on the geometry of a coronary artery.</p>
+          <p>The trade-off: smoothing can inadvertently alter or erode fine geometric features andintroduce shape distortion. My work includes studying smoothing behaviour, curvature evolution and geometric changes across different smoothing methods and stopping criteria. The video demonstrates the effect of Laplacian smoothing with a sufficient scaling factor on the geometry of a coronary artery.</p>
         </div>
         <div>
           <video controls loading="lazy" style="border-radius:var(--radius-md);">
@@ -187,7 +193,7 @@
     <div class="footer-inner">
       <div>
         <p class="footer-name">Avinash Kumar K. M.</p>
-        <p style="font-size:0.85rem;">PhD thesis submitted · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
+        <p style="font-size:0.85rem;">PhD · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
       </div>
       <div class="footer-links">
         <a href="mailto:avinash.kumar.20@iitdh.ac.in">Email</a>
@@ -196,7 +202,13 @@
         <a href="pdfs/Avinash_KM_CV.pdf" target="_blank">CV</a>
       </div>
     </div>
-    <p class="footer-copy">© 2025 Avinash Kumar K. M. All rights reserved.</p>
+    <p class="footer-copy">
+      © <span id="current-year"></span> Avinash Kumar K. M. All rights reserved.
+    </p>
+
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
   </footer>
 
   <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});">↑</button>

@@ -238,7 +238,7 @@
     <div class="footer-inner">
       <div>
         <p class="footer-name">Avinash Kumar K. M.</p>
-        <p style="font-size:0.85rem;">PhD thesis submitted · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
+        <p style="font-size:0.85rem;">PhD · Mechanical Engineering, IIT Dharwad · Dharwad, India</p>
       </div>
       <div class="footer-links">
         <a href="mailto:avinash.kumar.20@iitdh.ac.in">Email</a>
@@ -247,7 +247,13 @@
         <a href="pdfs/Avinash_KM_CV.pdf" target="_blank">CV</a>
       </div>
     </div>
-    <p class="footer-copy">© 2025 Avinash Kumar K. M. All rights reserved.</p>
+    <p class="footer-copy">
+      © <span id="current-year"></span> Avinash Kumar K. M. All rights reserved.
+    </p>
+
+    <script>
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
   </footer>
 
   <button class="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'});">↑</button>
